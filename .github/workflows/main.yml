@@ -1,0 +1,19 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  success-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Mensaje de éxito
+        run: echo "Todo está funcionando bien"
+
+  fail-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Forzar error
+        run: exit 1
